@@ -50,14 +50,14 @@ document.addEventListener('DOMContentLoaded', () => {
         try {
           await audio.play();
           setPlayIcon(true);
-          if (labelEl) labelEl.textContent = 'Now Playing · Chicago Divas';
+          if (labelEl) labelEl.textContent = 'Now Playing · Upcoming Album Preview';
         } catch (err) {
           if (labelEl) labelEl.textContent = 'Tap again to play audio';
         }
       } else {
         audio.pause();
         setPlayIcon(false);
-        if (labelEl) labelEl.textContent = 'Listen · Live Recording';
+        if (labelEl) labelEl.textContent = 'Listen · From the Upcoming Album';
       }
     });
 
@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
     audio.addEventListener('ended', () => {
       setPlayIcon(false);
       if (progressFill) progressFill.style.width = '0%';
-      if (labelEl) labelEl.textContent = 'Listen · Live Recording';
+      if (labelEl) labelEl.textContent = 'Listen · From the Upcoming Album';
     });
 
     if (progressWrap) {
