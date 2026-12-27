@@ -1257,43 +1257,19 @@ p:last-child {
   color: var(--text-stone);
 }
 
-/* Song List Concert Program */
-.program-sets {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: clamp(2.5rem, 5vw, 5rem);
-}
-
-.program-set__title {
-  font-size: 2rem;
-  color: var(--text-ivory);
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--rule-strong);
-  margin-bottom: 0.5rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-}
-
-.program-set__duration {
-  font-family: var(--font-sans);
-  font-size: 0.72rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--copper-bright);
-}
-
-.program-list {
+/* Song List Repertoire Grid (Alphabetical, Unnumbered) */
+.repertoire-grid {
   list-style: none;
   padding: 0;
   margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 clamp(2.5rem, 5vw, 5rem);
+  border-top: 1px solid var(--rule);
 }
 
-.program-list li {
-  display: flex;
-  align-items: baseline;
-  gap: 1.1rem;
-  padding: 0.95rem 0;
+.repertoire-grid li {
+  padding: 1rem 0;
   border-bottom: 1px solid var(--rule);
   font-family: var(--font-display);
   font-size: 1.55rem;
@@ -1555,7 +1531,8 @@ p:last-child {
     grid-column: span 1;
   }
 
-  .song-columns {
+  .song-columns,
+  .repertoire-grid {
     grid-template-columns: 1fr;
   }
 
